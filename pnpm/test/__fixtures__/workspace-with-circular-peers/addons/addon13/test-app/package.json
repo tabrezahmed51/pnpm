@@ -11,7 +11,7 @@
         "module7": "workspace:*",
         "addon7": "workspace:*",
         "addon13": "workspace:*",
-        "@babel/core": "~7.24.7",
+        "@babel/core": "~7.29.6",
         "@babel/plugin-transform-class-static-block": "~7.24.7",
         "@ember-data/adapter": "~4.12.8",
         "@ember/optional-features": "~2.1.0",
@@ -93,6 +93,6 @@
         "stylelint-prettier": "~3.0.0",
         "stylelint-scss": "~6.1.0",
         "typescript": "5.3.3",
-        "webpack": "~5.94.0"
+        "webpack": "~5.107.2"
     }
 }
