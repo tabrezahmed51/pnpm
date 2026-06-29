@@ -8,7 +8,7 @@
         "module6": "workspace:*",
         "addon7": "workspace:*",
         "addon12": "workspace:*",
-        "@babel/core": "~7.24.7",
+        "@babel/core": "~7.29.6",
         "@babel/plugin-transform-class-static-block": "~7.24.7",
         "@ember-data/adapter": "~4.12.8",
         "@ember-data/model": "~4.12.8",
@@ -74,6 +74,6 @@
         "qunit": "~2.21.0",
         "qunit-dom": "~2.0.0",
         "typescript": "5.3.3",
-        "webpack": "~5.94.0"
+        "webpack": "~5.108.1"
     }
 }
