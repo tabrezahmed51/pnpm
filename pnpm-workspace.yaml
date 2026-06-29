@@ -52,7 +52,7 @@ auditConfig:
     - GHSA-ffrw-9mx8-89p8
 
 catalog:
-  '@babel/core': ^7.26.10
+  '@babel/core': ^7.29.6
   '@babel/preset-typescript': ^7.26.0
   '@babel/types': ^7.26.10
   '@changesets/cli': ^2.29.5
@@ -283,7 +283,7 @@ catalog:
   strip-bom: ^4.0.0
   strip-comments-strings: 1.2.0
   symlink-dir: ^6.0.5
-  tar: ^6.2.1
+  tar: ^7.5.16
   tar-stream: ^2.2.0
   tempy: ^1.0.1
   terminal-link: ^2.1.1
